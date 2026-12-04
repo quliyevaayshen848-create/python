@@ -57,4 +57,4 @@ Beginner AI Engineering Project – In Development
 
 ## Author
 
-Ayshen Guliyeva
+Ayshen Guliyevas

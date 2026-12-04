@@ -1,5 +1,6 @@
 import json
 import os
+import csv
 from transformers import pipeline
 
 print("Loading AI model. Please wait...")
@@ -18,9 +19,10 @@ def analyze_feedback(feedback):
 
     prediction = classifier(feedback.strip())[0]
 
-    labels = { "negative": "Negative",
-    "neutral": "Neutral",
-    "positive": "Positive" 
+    labels = {
+        "negative": "Negative",
+        "neutral": "Neutral",
+        "positive": "Positive"
     }
 
     return {
@@ -28,6 +30,25 @@ def analyze_feedback(feedback):
         "sentiment": labels[prediction["label"]],
         "confidence": round(prediction["score"], 4)
     }
+
+
+def analyze_csv():
+    with open("feedback.csv", "r", encoding="utf-8") as file:
+        reader = csv.DictReader(file)
+
+        with open("csv_results.json", "a", encoding="utf-8") as output:
+            for row in reader:
+                feedback = row["feedback"]
+                result = analyze_feedback(feedback)
+
+                print(json.dumps(result, indent=4, ensure_ascii=False))
+
+                output.write(
+                    json.dumps(result, ensure_ascii=False) + "\n"
+                )
+
+
+analyze_csv()
 
 
 while True:
@@ -39,6 +60,6 @@ while True:
 
     result = analyze_feedback(feedback)
     print(json.dumps(result, indent=4))
+
     with open("feedback_results.json", "a", encoding="utf-8") as file:
         file.write(json.dumps(result, ensure_ascii=False) + "\n")
-    
