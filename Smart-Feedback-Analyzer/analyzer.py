@@ -1,4 +1,5 @@
 import json
+import os
 from transformers import pipeline
 
 print("Loading AI model. Please wait...")
@@ -38,3 +39,6 @@ while True:
 
     result = analyze_feedback(feedback)
     print(json.dumps(result, indent=4))
+    with open("feedback_results.json", "a", encoding="utf-8") as file:
+        file.write(json.dumps(result, ensure_ascii=False) + "\n")
+    
