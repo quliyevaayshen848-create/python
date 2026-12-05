@@ -47,19 +47,18 @@ def analyze_csv():
                     json.dumps(result, ensure_ascii=False) + "\n"
                 )
 
+if __name__ == "__main__":
+    analyze_csv()
 
-analyze_csv()
+    while True:
+        feedback = input("\nEnter customer feedback (or 'exit' to quit): ")
 
+        if feedback.lower() == "exit":
+            print("Program closed.")
+            break
 
-while True:
-    feedback = input("\nEnter customer feedback (or 'exit' to quit): ")
+        result = analyze_feedback(feedback)
+        print(json.dumps(result, indent=4))
 
-    if feedback.lower() == "exit":
-        print("Program closed.")
-        break
-
-    result = analyze_feedback(feedback)
-    print(json.dumps(result, indent=4))
-
-    with open("feedback_results.json", "a", encoding="utf-8") as file:
-        file.write(json.dumps(result, ensure_ascii=False) + "\n")
+        with open("feedback_results.json", "a", encoding="utf-8") as file:
+            file.write(json.dumps(result, ensure_ascii=False) + "\n")
