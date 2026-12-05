@@ -1,3 +1,20 @@
 {"feedback": "The product is amazing. I really like it.", "sentiment": "Positive", "confidence": 0.9434}
 {"feedback": "The delivery was very late and the product is terrible.", "sentiment": "Negative", "confidence": 0.9457}
 {"feedback": "The delivery was excellent!", "sentiment": "Positive", "confidence": 0.8985}
+{"feedback": "if __name__ == \"__main__\":", "sentiment": "Neutral", "confidence": 0.722}
+{"feedback": "    analyze_csv()", "sentiment": "Neutral", "confidence": 0.7239}
+{"error": "Feedback cannot be empty"}
+{"feedback": "    while True:", "sentiment": "Neutral", "confidence": 0.5575}
+{"feedback": "        feedback = input(\"\\nEnter customer feedback (or 'exit' to quit): \")", "sentiment": "Neutral", "confidence": 0.7808}
+{"error": "Feedback cannot be empty"}
+{"feedback": "        if feedback.lower() == \"exit\":", "sentiment": "Neutral", "confidence": 0.7334}
+{"feedback": "            print(\"Program closed.\")", "sentiment": "Neutral", "confidence": 0.65}
+{"feedback": "            break", "sentiment": "Neutral", "confidence": 0.3633}
+{"error": "Feedback cannot be empty"}
+{"feedback": "        result = analyze_feedback(feedback)", "sentiment": "Neutral", "confidence": 0.8134}
+{"feedback": "        print(json.dumps(result, indent=4))", "sentiment": "Neutral", "confidence": 0.8296}
+{"error": "Feedback cannot be empty"}
+{"feedback": "        with open(\"feedback_results.json\", \"a\", encoding=\"utf-8\") as file:", "sentiment": "Neutral", "confidence": 0.7771}
+{"feedback": "streamlit run app.py", "sentiment": "Neutral", "confidence": 0.7645}
+{"feedback": "The delivery was very late and the customer service was terrible.\n", "sentiment": "Negative", "confidence": 0.9424}
+{"feedback": "The delivery was very late and the customer service was terrible.\n", "sentiment": "Negative", "confidence": 0.9424}

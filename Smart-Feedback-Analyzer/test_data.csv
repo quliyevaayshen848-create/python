@@ -1,0 +1,20 @@
+
+feedback,true_sentiment
+"Məhsulun keyfiyyəti çox yaxşıdır, razı qaldım.",Positive
+"Çatdırılma sürətli oldu, təşəkkür edirəm.",Positive
+"Əməkdaşlar çox mehriban və köməksevərdir.",Positive
+"Məhsul gözlədiyimdən də yaxşı çıxdı.",Positive
+"Qiymət münasibdir və məhsul keyfiyyətlidir.",Positive
+"Xidmət əla idi, yenidən sifariş verəcəyəm.",Positive
+"Sifarişim bu gün çatdırıldı.",Neutral
+"Məhsulun rəngi şəkildəki kimidir.",Neutral
+"Qiymət 25 manatdır.",Neutral
+"Dəstək xidməti ilə əlaqə saxladım.",Neutral
+"Bağlama filialdan təhvil alındı.",Neutral
+"Bu məhsulun ölçüsü M-dir.",Neutral
+"Çatdırılma çox gecikdi, sifarişim vaxtında gəlmədi.",Negative
+"Məhsul xarab gəldi və keyfiyyəti pisdir.",Negative
+"Müştəri xidməti çox pisdir, əməkdaş kobud davrandı.",Negative
+"Bu məhsul həddindən artıq bahadır.",Negative
+"Ödəniş etdim, amma sifariş hələ də gəlməyib.",Negative
+"Əla, sifarişim cəmi 10 günə gəldi!",Negative
